@@ -1,5 +1,3 @@
-# 🔍 Data sources used in Agrihub
-
 ## Electronic transmission data
 
 ## Navis container tracking
