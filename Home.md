@@ -1,5 +1,5 @@
 ## Table of Contents
 
-- [Data sources](#data-sources)
-- [Pallet voyage allocation](#pallet-voyage-allocation)
+- [Data sources](#Data-sources)
+- [Pallet voyage allocation](#Pallet-voyage-allocation)
 
