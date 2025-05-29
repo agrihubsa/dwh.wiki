@@ -1,5 +1,3 @@
-# Agrihub Data Warehouse 📦🌍
-
 Welcome to the Agrihub Data Warehouse public documentation Wiki.
 
 Agrihub is a collaborative platform that brings together data from across South Africa’s fresh produce export supply chain. It is driven by partnerships with the Fresh Producers Exporters Forum (FPEF), South African Table Grape Industry (SATI), Citrus Growers Association (CGA), and Hortgro:contentReference[oaicite:0]{index=0}.
