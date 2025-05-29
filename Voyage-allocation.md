@@ -33,7 +33,7 @@ We do one final transformation on the file data to find the load port. In additi
 
 
 ## Sail Date Data
-The sail date table is a way of tracking date and time stamps of all the vessels that have departed South African ports (including Maputo and Walvis Bay). This confirms exact sail date and time with the ZA departure date. The ZA departure date is an indication when a vessels leaves South African waters on route to its destination.
+The sail date table is a way of tracking date and time stamps of all the vessels that have departed South African ports (including Maputo and Walvis Bay). This confirms exact sail date and time with the ZA departure date. The ZA departure date is an indication when a vessels leaves South African waters on route to its destination. A useful blog post about this process can be found [here](https://www.linkedin.com/pulse/boost-your-analytic-workflow-python-online-web-services-jolene-wium-r3zue/).
 
 ![BLOG002FIG002](https://github.com/user-attachments/assets/54fdacca-353c-45b3-a316-2b47eedc31fe)
 
