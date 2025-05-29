@@ -8,11 +8,11 @@ Our goal is to improve visibility and planning in the inland logistics system by
 
 ## 📚 Table of Contents
 
-- [Data sources](#Data-sources)
-- [Pallet voyage allocation](#Pallet-voyage-allocation)
-- [Issue tracker](#issue-tracker)
-- [Contributing](#contributing)
-
+- [Data sources](https://github.com/agrihubsa/dwh/wiki/Data-sources)
+- [Pallet voyage allocation](https://github.com/agrihubsa/dwh/wiki/Voyage-allocation)
+- _Next topic_
+- _Next topic_
+- _Next topic_
 
 ## 🧾 Issue tracker
 
@@ -22,6 +22,4 @@ To log issues, bugs, or feature requests, visit our [GitHub Issue Tracker](https
 
 ## 🤝 Contributing
 
-Interested in contributing? We welcome ideas, feedback, and feature requests. Please create a card in the issue tracker or send us an email.
-
----
+Interested in contributing? We welcome ideas, feedback, and feature requests. Please create a card in the issue tracker or send us an email. We also have weekly sessions on the platform where we prioritise and understand the data. Send us a request to join these sessions if you are interested.
