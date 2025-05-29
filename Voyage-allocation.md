@@ -18,11 +18,11 @@ When a pallet is dispatched, an electronic record is sent to Agrihub. This conta
 
 ---
 
-## 🚚 If the Pallet Is Shipped in a Container
+### 🚚 If the Pallet Is Shipped in a Container
 
 PO files en route to the port (containing an OK record) will include a vessel name. If the container is shipped to a South African load port, Agrihub can request a status update for that container from Transnet via their Navis system. We receive daily updates on that container, including the vessel name and departure date metadata.
 
-## 🧊 If the Pallet Is Not Shipped in a Container but via a Reefer Vessel
+### 🧊 If the Pallet Is Not Shipped in a Container but via a Reefer Vessel
 
 Some pallets are shipped using reefer vessels. These pallets are registered in a Mate’s Receipt (MT) file, which includes a `LOAD_NAME` field containing the vessel name.
 
@@ -33,8 +33,6 @@ Some pallets are shipped using reefer vessels. These pallets are registered in a
 Once the vessel name is received from Navis or the source files, we clean it. Unfortunately, vessel name fields are often free-text entries in the source systems. Agrihub applies various mapping mechanisms—such as fuzzy search—but this remains a manual step we review daily. The cleaned vessel name is then mapped to the Sail Date table in our system.
 
 We perform one final transformation to determine the load port. In addition to the vessel name master, Agrihub maintains a list of dispatch locations that precede vessel loading. This list allows us to estimate the load port’s proximity when a pallet is not transported in a container or when no Navis return is available.
-
----
 
 ## 🗓️ Sail Date Data
 
