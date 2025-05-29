@@ -1,5 +1,3 @@
-# Pallet Voyage Allocation
-
 Those familiar with electronic transmission data will understand the challenges of data quality in EDI files. At Agrihub, our goal is to assign each pallet to the correct vessel. In this section, we explain how we handle vessel assignment and address various edge cases.
 
 ## 📚 Data Sources
