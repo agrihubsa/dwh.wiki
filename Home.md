@@ -26,11 +26,3 @@ To log issues, bugs, or feature requests, visit our [GitHub Issue Tracker](https
 Interested in contributing? We welcome ideas, feedback, and feature requests. Please create a card in the issue tracker or send us an email.
 
 ---
-
-## 📣 About Agrihub
-
-Agrihub is a collaboration between FPEF, SATI, CGA, and Hortgro to enhance decision-making and efficiency in South Africa’s fruit export system.
-
-![Agrihub ERD](https://github.com/user-attachments/assets/5a9b19e0-90b3-4034-8602-a3040359a032)
-
----
