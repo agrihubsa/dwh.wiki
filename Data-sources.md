@@ -1,3 +1,5 @@
+Agrihub aggregates data from several sources to ensure can give an accurate representation of fresh produce stock flowing through the supply chain. These are the data sources we use. A comrehensive source to target mapping is provided in our [Data Dictionary](https://github.com/agrihubsa/dwh/blob/main/AgriHub%20Data%20Dictionary.xlsx), maintained in source control for you to always have the latest version. 
+
 ## 📦 Electronic transmission data
 
 Our main data source is the EDI files provided by export, cold store and pack house systems in the industry. These contain information about a pallet - its content, origin and destination. 
@@ -22,6 +24,6 @@ This is where it can get tricky - please see the [Pallet voyage allocation](http
 
 ## 🧮 Agrihub Census
 
-## 🧑‍💻 Manually maintained mapping tables
+## 🧑‍💻 Manual mapping tables
 
 
