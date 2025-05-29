@@ -13,7 +13,6 @@ Our goal is to improve visibility and planning in the inland logistics system by
 - [Issue tracker](#issue-tracker)
 - [Contributing](#contributing)
 
----
 
 ## 🧾 Issue tracker
 
