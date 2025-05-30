@@ -4,7 +4,7 @@ Agrihub aggregates data from several sources to provide an accurate representati
 
 Our primary data source is the EDI files provided by export, cold store, and pack house systems in the industry. These files contain information about a pallet—its contents, origin, and destination.
 
-For more detail on the structure and contents of these files, refer to the following official Paltrack documentation:
+For more detail on the structure and contents of these files, refer to the following official documentation:
 
 - [Railings (RL) and Dispatch (PO) Transmission File Record Layout](https://helpdesk.paltrack.co.za/File/DownloadFile?downloadsId=173)
 - [Stock (PS) Transmission File Record Layout](https://helpdesk.paltrack.co.za/File/DownloadFile?downloadsId=172)
