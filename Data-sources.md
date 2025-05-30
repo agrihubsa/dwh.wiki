@@ -11,6 +11,12 @@ For more detail on the structure and contents of these files, refer to the follo
 - [Intake (PI) Transmission File Record Layout](https://helpdesk.paltrack.co.za/File/DownloadFile?downloadsId=171)
 - [Mate’s Receipt (MT) Transmission File Record Layout](https://helpdesk.paltrack.co.za/File/DownloadFile?downloadsId=170)
 
+These files are parsed and saved in a columnar format in our database. Relevant information is extracted from these raw tables into the data warehouse, where we can track a pallet through the supply chain.
+
+Why extract data into warehouse tables?
+
+By extracting and transforming this data into structured warehouse tables, we reduce the processing load required when analysts query the data for reporting. More importantly, this approach enables us to consolidate multiple data points relating to the same pallet. For example, data from a stock file can be linked to dispatch events—each file contributing a different part of the overall picture. This integration supports robust traceability and informed decision-making across the supply chain.
+
 ## 🏗️ Navis container tracking
 
 Agrihub is privileged to have a long-standing, trusted relationship with Transnet. We receive daily updates on container movements in the port and use these to verify when a container has reached the port and when it has sailed. This is a crucial step in confirming our data.
